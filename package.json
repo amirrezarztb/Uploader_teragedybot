@@ -1,0 +1,20 @@
+{
+  "name": "telegram-uploader",
+  "version": "1.0.2",
+  "description": "Production-ready Telegram uploader + content gate bot (Persian UI)",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "package": "bash scripts/package.sh"
+  },
+  "author": "prepared-for-user",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.0.0",
+    "telegraf": "^4.12.3",
+    "node-fetch": "^2.6.7"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}
